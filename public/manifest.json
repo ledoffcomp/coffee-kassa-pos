@@ -1,0 +1,17 @@
+{
+  "name": "Касса — Кофейня",
+  "short_name": "Касса",
+  "description": "Современное рабочее место кассира для кофейни навынос",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0f13",
+  "theme_color": "#0d0f13",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/img/p1.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
